@@ -1,0 +1,40 @@
+|--- pasajeros_dia <= 11363.50
+|   |--- pasajeros_hora_pico <= 1158.00
+|   |   |--- conexiones <= 5.50
+|   |   |   |--- class: BAJA
+|   |   |--- conexiones >  5.50
+|   |   |   |--- tiempo_espera_min <= 6.21
+|   |   |   |   |--- class: BAJA
+|   |   |   |--- tiempo_espera_min >  6.21
+|   |   |   |   |--- class: BAJA
+|   |--- pasajeros_hora_pico >  1158.00
+|   |   |--- pasajeros_dia <= 9974.00
+|   |   |   |--- pasajeros_dia <= 9054.50
+|   |   |   |   |--- class: BAJA
+|   |   |   |--- pasajeros_dia >  9054.50
+|   |   |   |   |--- class: MEDIA
+|   |   |--- pasajeros_dia >  9974.00
+|   |   |   |--- class: BAJA
+|--- pasajeros_dia >  11363.50
+|   |--- pasajeros_dia <= 28528.50
+|   |   |--- pasajeros_dia <= 17283.50
+|   |   |   |--- tiempo_espera_min <= 2.64
+|   |   |   |   |--- class: BAJA
+|   |   |   |--- tiempo_espera_min >  2.64
+|   |   |   |   |--- class: MEDIA
+|   |   |--- pasajeros_dia >  17283.50
+|   |   |   |--- pasajeros_hora_pico <= 4025.50
+|   |   |   |   |--- class: MEDIA
+|   |   |   |--- pasajeros_hora_pico >  4025.50
+|   |   |   |   |--- class: MEDIA
+|   |--- pasajeros_dia >  28528.50
+|   |   |--- pasajeros_hora_pico <= 3972.50
+|   |   |   |--- tiempo_espera_min <= 6.99
+|   |   |   |   |--- class: MEDIA
+|   |   |   |--- tiempo_espera_min >  6.99
+|   |   |   |   |--- class: ALTA
+|   |   |--- pasajeros_hora_pico >  3972.50
+|   |   |   |--- pasajeros_dia <= 31332.00
+|   |   |   |   |--- class: ALTA
+|   |   |   |--- pasajeros_dia >  31332.00
+|   |   |   |   |--- class: ALTA

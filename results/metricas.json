@@ -1,0 +1,15 @@
+{
+    "registros_totales": 300,
+    "registros_entrenamiento": 225,
+    "registros_prueba": 75,
+    "accuracy": 0.8133333333333334,
+    "f1_macro": 0.800937950937951,
+    "clases": [
+        "ALTA",
+        "BAJA",
+        "MEDIA"
+    ],
+    "origen_datos": [
+        "SIMULADO"
+    ]
+}
